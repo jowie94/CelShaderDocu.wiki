@@ -8,4 +8,4 @@ This is the documentation for the plugin that can be found in the [__Unreal Engi
 1. Getting Started
 2. Configure the cel post process effect
 3. Configure the outline post process effect
-4. Technical information
+4. Features
